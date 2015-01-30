@@ -5,9 +5,9 @@ Because libstumbler is used in Fennec, it is required to be extremely low impact
 
 The library has two modes of operation: 
 
-1. Actively Polling Locations. This is how Mozilla Stumbler app uses the library. The GPS is polled every few seconds. And on each new location, Wi-Fi and Cell scans take place.
+1. **Actively Polling Locations**. This is how Mozilla Stumbler app uses the library. The GPS is polled every few seconds. And on each new location, Wi-Fi and Cell scans take place.
 
-2. Passive Location Listening. This is how Fennec uses the library. The service listens passively for locations, when a GPS location is received (because another app requested this) then scans take place.
+2. **Passive Location Listening**. This is how Fennec uses the library. The service listens passively for locations, when a GPS location is received (because another app requested this) then scans take place.
 
 
 ## Stumbler Components
