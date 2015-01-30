@@ -1,6 +1,7 @@
 ## libstumbler (a.k.a. stumbler service) 
 
 The service is being transitioned into a stand-alone stumbler library.
+Because libstumbler is used in Fennec, it is required to be extremely low impact (no discernible battery consumption, no database, no active GPS scanning).
 
 The components of this are:
 
