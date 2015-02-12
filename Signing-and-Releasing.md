@@ -98,6 +98,7 @@ You will probably find only the `android-release-unsigned.apk` file.
 10. Add some release notes and give @credit to contributors!
 
 In summary:
+
 1. git pull
 2. vim android/build.gradle (bump the version number)
 3. git tag vX.X.X
