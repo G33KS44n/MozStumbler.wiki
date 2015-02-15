@@ -1,0 +1,2 @@
+Welcome to the MozStumbler wiki! MozStumbler is a part of Mozilla Location Service (MLS). Mozilla Location Service (MLS)is an open service which lets devices determine their location based on network infrastructure like WiFi access points and cell towers. This network based location service complements satellite based navigation systems like A-GPS. Combined these two approaches are one of the foundations for enabling context aware applications. 
+ 
